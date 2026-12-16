@@ -1,0 +1,103 @@
+/* Blumenfield Studios: warm wood and paper, like the games. Plain CSS, no build step. */
+:root {
+  --wood: #6b4423;
+  --wood-dark: #4a2e17;
+  --paper: #fbf5e6;
+  --paper-edge: #e8dcc0;
+  --ink: #2e2416;
+  --ink-soft: #5d4e3a;
+  --gold: #f2c14e;
+  --gold-dark: #c8962a;
+  --leaf: #2f4a26;
+  --pink: #f6b6c8;
+  --radius: 16px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font: 17px/1.55 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background:
+    repeating-linear-gradient(90deg, rgba(0,0,0,.05) 0 2px, transparent 2px 9px),
+    linear-gradient(var(--wood), var(--wood-dark));
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a { color: #8a4b12; }
+a:hover { color: var(--wood-dark); }
+
+.wrap { width: min(920px, 100% - 32px); margin: 0 auto; }
+
+header.site {
+  padding: 18px 0;
+  color: var(--paper);
+}
+header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--paper); text-decoration: none; font-weight: 800; font-size: 1.15rem; }
+.brand img { width: 40px; height: 40px; }
+header.site nav a { color: var(--paper); text-decoration: none; font-weight: 600; padding: 10px 12px; border-radius: 10px; display: inline-block; min-height: 44px; }
+header.site nav a:hover, header.site nav a[aria-current="page"] { background: rgba(255,255,255,.12); }
+
+main { flex: 1; padding-bottom: 32px; }
+
+.hero { color: var(--paper); text-align: center; padding: 28px 0 36px; }
+.hero h1 { font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.1; margin: 0 0 12px; }
+.hero p { font-size: 1.15rem; margin: 0 auto; max-width: 36em; opacity: .92; }
+
+.card {
+  background: var(--paper);
+  border: 3px solid var(--paper-edge);
+  border-radius: var(--radius);
+  box-shadow: 0 6px 0 rgba(0,0,0,.25);
+  padding: 24px;
+  margin: 0 0 22px;
+}
+.card h2 { margin-top: 0; }
+.card h2, .card h3 { line-height: 1.25; }
+
+.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+.app { display: flex; flex-direction: column; gap: 12px; margin: 0; }
+.app-head { display: flex; align-items: center; gap: 14px; }
+.app-head img, .app-icon { width: 72px; height: 72px; border-radius: 18px; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+.app-icon.placeholder { display: grid; place-items: center; background: #23395b; color: #fff; font-weight: 800; font-size: 1.6rem; }
+.app-head h2 { margin: 0; font-size: 1.35rem; }
+.app-head p { margin: 2px 0 0; color: var(--ink-soft); }
+.app .links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 18px; border-radius: 12px;
+  font-weight: 700; text-decoration: none; color: var(--ink);
+  background: var(--gold); border: 2px solid var(--gold-dark);
+  box-shadow: 0 3px 0 var(--gold-dark);
+}
+.button:hover { color: var(--ink); filter: brightness(1.05); }
+.button.secondary { background: #f1e7cf; border-color: #cbb88f; box-shadow: 0 3px 0 #cbb88f; }
+.button[aria-disabled="true"] { opacity: .6; pointer-events: none; }
+
+.badge { display: inline-block; font-size: .8rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; background: #e3f1d8; color: #2f5a1f; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.features li { background: #fff9ec; border: 2px solid var(--paper-edge); border-radius: 12px; padding: 14px 16px; }
+.features strong { display: block; margin-bottom: 4px; }
+
+.faq h3 { margin: 22px 0 6px; font-size: 1.08rem; }
+.faq p { margin: 0 0 8px; }
+.prose h2 { margin-top: 28px; }
+.prose h2:first-child { margin-top: 0; }
+.muted { color: var(--ink-soft); font-size: .95rem; }
+
+footer.site { color: var(--paper); opacity: .85; padding: 20px 0 28px; font-size: .92rem; }
+footer.site .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+footer.site a { color: var(--paper); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .button { transition: filter .15s; }
+}
