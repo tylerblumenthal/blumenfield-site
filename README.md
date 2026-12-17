@@ -10,12 +10,10 @@ The Blumenfield Studios website: plain HTML and CSS, no build step. GitHub Pages
 | `/zoonomics/` | `zoonomics/index.html` | The game's page (App Store Connect → Marketing URL) |
 | `/zoonomics/support/` | `zoonomics/support/index.html` | Support URL in App Store Connect |
 | `/zoonomics/privacy/` | `zoonomics/privacy/index.html` | Privacy Policy URL in App Store Connect |
-| `/app-ads.txt` | `app-ads.txt` (not yet) | AdMob's check; add the one line AdMob gives |
+| `/app-ads.txt` | `app-ads.txt` | AdMob's check: the one line AdMob gives (publisher pub-5153245233083627) |
 
 ## To do
 
-- **app-ads.txt:** AdMob → Apps → View all apps → app-ads.txt gives one line (`google.com, pub-…, DIRECT, f08c47fec0942fa0`).
-  Save it as `app-ads.txt` in this folder.
 - **Privacy policy:** replace the summary on `zoonomics/privacy/` with the Termly policy (or embed it), naming the
   company by its legal name.
 - **After the LLC rename is approved:** change the footer to "© Blumenfield Studios, LLC" on every page.
