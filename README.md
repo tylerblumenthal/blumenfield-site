@@ -14,9 +14,6 @@ The Blumenfield Studios website: plain HTML and CSS, no build step. GitHub Pages
 
 ## To do
 
-- **Privacy policy:** replace the summary on `zoonomics/privacy/` with the Termly policy (or embed it), naming the
-  company by its legal name.
-- **After the LLC rename is approved:** change the footer to "© Blumenfield Studios, LLC" on every page.
 - **When Zoonomics is on the App Store:** swap "Coming soon" for the App Store link on the home page and the game page.
 - **Stream Smart:** its card links to usestreamsmart.com; add an icon and an App Store link if you like.
 
